@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WA State Spending Explorer</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <main class="main">
+      <div class="chat-area" id="chat-area">
+        <div class="welcome" id="welcome">
+          <div class="welcome-brand">
+            <span class="brand-icon">📊</span>
+            <span class="brand-label">Spending Explorer</span>
+          </div>
+          <h1>What would you like to know?</h1>
+          <p>Ask anything about Washington State vendor spending in plain English.</p>
+          <div class="suggestion-grid" id="suggestion-grid"></div>
+        </div>
+      </div>
+
+      <div class="input-bar">
+        <div class="input-wrap">
+          <textarea
+            id="question-input"
+            placeholder="Ask about WA state spending…"
+            rows="1"
+          ></textarea>
+          <button id="send-btn" onclick="sendQuestion()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+        <div class="input-footnote">451,029 payment records · FY 2022</div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
